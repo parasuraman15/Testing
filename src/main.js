@@ -4,7 +4,7 @@ import { setupCounter } from './counter.js'
 document.querySelector('#app').innerHTML = `
   <header class="header">
     <span class="badge">Live on Netlify</span>
-    <h1>Welcome to <span class="accent">raja world</span></h1>
+    <h1>Welcome to <span class="accent">parasuram world</span></h1>
     <p class="subtitle">
       A small Vite project in your <code>D:\\Testing</code> folder — built locally, deployed globally.
     </p>
